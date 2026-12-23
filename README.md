@@ -1,127 +1,24 @@
-# 👋 Hey, I'm Dhaval Rathod!
+# 💫 About Me:
+<br><br>- 🎓 I'm a **BCA student** passionate about building web applications.<br>- 💻 Skilled in **React** and **Python**.<br>- 🚀 I have built and deployed **2 live projects**:<br>  - [PulseFit](https://pluse-fit.netlify.app) — a fitness tracker for workouts, training & nutrition.<br>  - [Pair Up](https://simple-game-flax.vercel.app) — a simple memory game.<br>- 🌱 Always learning, building, and shipping new projects.
 
-\<h3 align="center">💻 BCA Student | React Developer | Python Enthusiast\</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C7FF&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Experiences;React+%7C+Python+Developer;Turning+Ideas+Into+Reality;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00C7FF\&center=true\&vCenter=true\&width=600\&lines=Building+Modern+Web+Experiences;React+%7C+Python+Developer;Turning+Ideas+Into+Reality;Always+Learning+%26+Building)" alt="Typing SVG" /> \</p>
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dhavall004) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Dhaval Rathod) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dhavalrathod1457@gmail.com) 
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:00DFD8&height=180&section=header&text=Welcome%20To%20My%20GitHub&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=0:007CF0,100:00DFD8\&height=180\&section=header\&text=Welcome%20To%20My%20GitHub\&fontSize=30\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)" width="100%" />
-\</p>
+# 💻 Tech Stack:
+![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=dhaval5559&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=dhaval5559&theme=gruvbox_light&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=dhaval5559&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🚀 About Me
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-I'm a **BCA student** passionate about creating modern, interactive, and user-friendly web applications.
-
-- 💻 Skilled in **React.js and Python**
-- 🌱 Currently exploring new technologies and improving my development skills.
-- 🚀 Built and deployed **2 live projects**.
-- 🎯 Interested in Web Development, UI/UX and problem-solving.
-- ⚡ My goal is to turn creative ideas into real-world applications.
-
-## 🌐 Connect With Me
-
-\<p align="left">
-&#x20; \<a href="[https://instagram.com/dhavall004](https://instagram.com/dhavall004)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:dhavalrathod1457\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/dhaval5559](https://github.com/dhaval5559)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://mastodon.social/@DhavalRathod](https://mastodon.social/@DhavalRathod)">
-&#x20;   \<img src="[https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=white](https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge\&logo=mastodon\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
-
-## 🛠️ Tech Stack
-
-### 💻 Languages & Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,python,nodejs,dotnet,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,python,nodejs,dotnet,bootstrap)"/>
-\</p>
-
-### 🗄️ Database & Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,vercel,netlify,notion](https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,vercel,netlify,notion)"/>
-\</p>
-
-### 🎨 Design & Data
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=canva,ps,ae,numpy,pandas](https://skillicons.dev/icons?i=canva,ps,ae,numpy,pandas)"/>
-\</p>
-
-### 🎮 Other Technologies & Interests
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=unity,unreal,aws](https://skillicons.dev/icons?i=unity,unreal,aws)"/>
-\</p>
-
-## 🚀 Featured Projects
-
-\<table>
-\<tr>
-\<td width="50%">
-\<h3 align="center">💪 PulseFit\</h3>
-\<div align="center">
-\<a href="[https://pluse-fit.netlify.app](https://pluse-fit.netlify.app)">
-\<img src="[https://img.shields.io/badge/VIEW_LIVE_PROJECT-00C7B7?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/VIEW_LIVE_PROJECT-00C7B7?style=for-the-badge\&logo=netlify\&logoColor=white)"/>
-\</a>
-\<p>A fitness platform focused on workouts, training and nutrition tracking.\</p>
-\<p>\<b>Focus:\</b> Fitness | Web Development\</p>
-\</div>
-\</td>
-
-\<td width="50%">
-\<h3 align="center">🧠 Pair Up\</h3>
-\<div align="center">
-\<a href="[https://simple-game-flax.vercel.app](https://simple-game-flax.vercel.app)">
-\<img src="[https://img.shields.io/badge/PLAY_LIVE_GAME-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PLAY_LIVE_GAME-000000?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
-\</a>
-\<p>A simple and interactive memory game designed to challenge your memory.\</p>
-\<p>\<b>Focus:\</b> JavaScript | Game Development\</p>
-\</div>
-\</td>
-\</tr>
-\</table>
-
-## 📊 GitHub Analytics
-
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=dhaval5559&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=dhaval5559\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)"/>
-&#x20; \<img width="49%" src="[https://streak-stats.demolab.com?user=dhaval5559&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=dhaval5559\&theme=tokyonight\&hide_border=true)"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dhaval5559&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=dhaval5559\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-\</p>
-
-## 🏆 GitHub Achievements
-
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=dhaval5559&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1](https://github-profile-trophy.vercel.app/?username=dhaval5559\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&row=1)"/>
-\</p>
-
-## 🐍 Contribution Activity
-
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation"/>
-\</p>
-
-## 💭 Developer Quote
-
-\<p align="center">
-&#x20; \<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)"/>
-\</p>
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=dhaval5559&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=dhaval5559&icon=0&color=0)](https://visitcount.itsvg.in)
 
-\<p align="center">   \<b>✨ Code. Create. Innovate. Repeat. ✨\</b> \</p>
-
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=dhaval5559&label=PROFILE+VIEWS&color=00C7B7&style=for-the-badge](https://komarev.com/ghpvc/?username=dhaval5559\&label=PROFILE+VIEWS\&color=00C7B7\&style=for-the-badge)"/> \</p>
-
-\<p align="center">⭐ Thanks for visiting my profile! Feel free to explore my repositories.\</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
